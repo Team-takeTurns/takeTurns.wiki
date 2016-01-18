@@ -16,13 +16,13 @@ The strengths include: no sign up necessary, simple navigation, nice UI. One big
 Proposed solution
 A web app for both desktop and mobile devices.
 Strengths:
-##A web application that runs on browser eliminates work for creating an app for each type of device in the mobile sector
-##Simple navigation
-##User-friendly view (monthly, weekly, daily)
-##No sign-up required
+# A web application that runs on browser eliminates work for creating an app for each type of device in the mobile sector
+# Simple navigation
+# User-friendly view (monthly, weekly, daily)
+# No sign-up required
 Weaknesses
-##Limited data storage
-##Compared to native apps, web apps have limited access to features in a mobile device
+# Limited data storage
+# Compared to native apps, web apps have limited access to features in a mobile device
 Provide a diagram of your system's architecture with proper captioning and accompanying explanations in the body of the text.
 
 Provide a diagram of your system's architecture with proper captioning and accompanying explanations in the body of the text.
