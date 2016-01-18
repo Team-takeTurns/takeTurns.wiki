@@ -4,7 +4,6 @@ A family is looking for a solution that would allow easy scheduling of turns in 
 
 Literature review
 Some solutions were investigated:
-<br />
 # Google calendar.
  Google calendar allows multiple users to view each other’s calendars. It has a mobile version for multiple types of devices and desktop version. It has a nice UI, color coding, reminders, and many other interesting features. This option was not attractive to the customer for the following reasons:
  ## Every user has to have a Gmail account to use Google calendar and those who doesn’t have it are required to sign-up.
@@ -21,7 +20,6 @@ Strengths:
 # Simple navigation
 # User-friendly view (monthly, weekly, daily)
 # No sign-up required
-<br/>
 
 Weaknesses:
 # Limited data storage
