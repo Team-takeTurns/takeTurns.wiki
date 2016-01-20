@@ -1,5 +1,8 @@
 <h2>Project Overview</h2>
-<br/>
+
+More detailed documentation can be found at link below.
+"Link to Google Drive":https://drive.google.com/folderview?id=0B9IH3kV9VeEkNkREMEQ2TF9Ic3c&usp=sharing
+
 <h3>Background</h3>
 A family is looking for a solution that would allow easy scheduling of turns in taking care of their father who suffers from Alzheimer’s. Currently the family is scheduling activities via email which tends to be complicated as some members, sometimes, start a separate chain or respond only to one person. They use a variety of devices, ranging from cellphones, tablets and to desktops, of different brands and also have different e-mail providers.
 
