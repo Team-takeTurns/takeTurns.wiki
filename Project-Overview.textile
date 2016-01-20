@@ -31,3 +31,10 @@ Provide a diagram of your system's architecture with proper captioning and accom
 
 <h3>Architecture</h3>
 !http://i.imgur.com/kDoXoKp.png?1!
+
+|<h3> Client </h3>|<h3> Server </h3>|<h3> Database</h3>|
+|* User accesses web app from their smartphone, tablet, or PC.
+* App uses RESTful services to provide real-time data to the  users
+* App sends requests from user to node.js server|* Node.js server sends responses and receives requests in real time
+* Node.js sends customer created content and details to MongoDB 
+* Node.js is used for email notifications|* MongoDB stores customer created content and user details as JSON files|
