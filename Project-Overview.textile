@@ -1,9 +1,9 @@
-Project Overview
+<h2>Project Overview</h2>
 <br/>
-Background
+<h3>Background</h3>
 A family is looking for a solution that would allow easy scheduling of turns in taking care of their father who suffers from Alzheimer’s. Currently the family is scheduling activities via email which tends to be complicated as some members, sometimes, start a separate chain or respond only to one person. They use a variety of devices, ranging from cellphones, tablets and to desktops, of different brands and also have different e-mail providers.
 
-Literature review
+<h3>Literature review</h3>
 Some solutions were investigated:
 # Google calendar.
  Google calendar allows multiple users to view each other’s calendars. It has a mobile version for multiple types of devices and desktop version. It has a nice UI, color coding, reminders, and many other interesting features. This option was not attractive to the customer for the following reasons:
@@ -13,17 +13,17 @@ Some solutions were investigated:
 # Doodle. 
 The strengths include: no sign up necessary, simple navigation, nice UI.  The customer wants to have an overview of the week or even a month and the drill down to particular day. Doodle offers monthly view and weekly view but it does not fit the screen. The main reason this option was not attractive to the customer is that the view does not meet their needs.
 
-Proposed solution
+<h3>Proposed solution</h3>
 A web app for both desktop and mobile devices.
-Strengths:
+<h5>Strengths:</h5>
 # A web application that runs on browser eliminates work for creating an app for each type of device in the mobile sector
 # Simple navigation
 # User-friendly view (monthly, weekly, daily)
 # No sign-up required
 
-Weaknesses:
+<h5>Weaknesses:</h5>
 # Limited data storage
 # Compared to native apps, web apps have limited access to features in a mobile device
 Provide a diagram of your system's architecture with proper captioning and accompanying explanations in the body of the text.
 
-Provide a diagram of your system's architecture with proper captioning and accompanying explanations in the body of the text.
+<h3>Architecture</h3>
