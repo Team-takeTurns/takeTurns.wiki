@@ -30,3 +30,4 @@ A web app for both desktop and mobile devices.
 Provide a diagram of your system's architecture with proper captioning and accompanying explanations in the body of the text.
 
 <h3>Architecture</h3>
+!http://imgur.com/kDoXoKp(Architecture)!
