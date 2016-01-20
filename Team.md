@@ -1,8 +1,3 @@
-Welcome to the takeTurns wiki!
-
-***
-
-
 ### Team Information
 
 <table border="1" style="width:100%">
