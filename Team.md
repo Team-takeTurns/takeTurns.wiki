@@ -58,11 +58,11 @@
     <td>fofougwu@my.centennialcollege.ca</td>
   </tr>
 <tr>
-    <td></td>
+    <td>Natchee</td>
     <td>Ibrahim</td> 
-    <td></td>
-    <td></td>
-    <td></td> 
-    <td></td>
+    <td>300767752</td>
+    <td>Developer</td>
+    <td>ibrahim.natchee@gmail.com</td> 
+    <td>inatchee@my.centennialcollege.ca</td>
   </tr>
 </table>
