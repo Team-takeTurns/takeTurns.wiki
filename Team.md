@@ -12,6 +12,7 @@
     <td>Palaya</td>
     <td>Roald</td> 
     <td>Customer</td>
+    <td></td>
     <td>rpalaya@my.centennialcollege.ca</td>
   </tr>
   <tr>
@@ -46,6 +47,7 @@
     <td>Ofougwuka</td>
     <td>Francis</td> 
     <td>Developer</td>
+    <td></td>
     <td>fofougwu@my.centennialcollege.ca</td>
   </tr>
 <tr>
