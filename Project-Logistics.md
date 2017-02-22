@@ -1,4 +1,4 @@
-## Appendix B
+## Project Logistics
 
 The team decided to go with a new project for this COMP313-003 course. The decision was based on several criteria:
 <ol>
